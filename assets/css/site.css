@@ -2120,6 +2120,8 @@ body.menu-open .dgp-pill, body.is-locked .dgp-pill, .dgp-pill.is-low { opacity: 
 .hch-foot .btn-line { color: #fff; border-color: rgba(255,255,255,.3); background: transparent; }
 @media (max-width: 720px) {
   .cases.two { grid-template-columns: 1fr; }
-  .hch-row { padding: 14px 16px; gap: 10px 14px; } .hch { font-size: 13.5px; } .hch svg { width: 18px; height: 18px; } .hch-row > b { width: 100%; }
+  .hch-row { display: grid; grid-template-columns: repeat(4, 1fr); padding: 14px 10px 16px; gap: 12px 4px; }
+  .hch-row > b { grid-column: 1 / -1; padding-left: 6px; font-size: 12.5px; }
+  .hch { flex-direction: column; gap: 7px; font-size: 12.5px; letter-spacing: -.02em; text-align: center; } .hch svg { width: 22px; height: 22px; }
   .hch-foot { padding: 22px 20px; } .hch-foot .btns, .hch-foot .btn { width: 100%; justify-content: center; }
 }
