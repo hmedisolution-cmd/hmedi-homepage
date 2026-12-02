@@ -2105,3 +2105,21 @@ body.menu-open .dgp-pill, body.is-locked .dgp-pill, .dgp-pill.is-low { opacity: 
 .aeo-benefit .compare td small { display: block; margin-top: 2px; font-size: 12px; font-weight: 500; color: var(--muted); }
 .br-m { display: none; }
 @media (max-width: 720px) { .aeo-webtable .compare td b { font-size: 13.5px; } .br-m { display: inline; } .aeo-benefit .compare td small { font-size: 10.5px; } .aeo-webtable .compare th, .aeo-webtable .compare td { padding-left: 4px; padding-right: 4px; } .aeo-webtable .compare th:first-child, .aeo-webtable .compare td:first-child { width: 30%; padding-left: 10px; } }
+
+/* ===== 메인 AI 마케팅 · AEO 구역 (index.html #ai-marketing) ===== */
+.cases.two { grid-template-columns: repeat(2, 1fr); }
+.home-aeo .head .lead { max-width: 760px; }
+.hch-row { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 18px; margin-bottom: 18px; padding: 16px 22px; border-radius: 16px; background: #fff; border: 1px solid var(--line); }
+.hch-row > b { font-size: 13.5px; font-weight: 800; color: var(--muted); margin-right: 4px; }
+.hch { display: inline-flex; align-items: center; gap: 8px; font-size: 14.5px; font-weight: 700; color: var(--ink); white-space: nowrap; }
+.hch svg { width: 20px; height: 20px; flex: none; }
+.hch-foot { margin-top: 18px; padding: 24px 28px; border-radius: 20px; background: var(--ink); color: #fff; display: flex; align-items: center; justify-content: space-between; gap: 16px 24px; flex-wrap: wrap; }
+.hch-foot b { display: block; font-size: 24px; font-weight: 900; letter-spacing: -.03em; }
+.hch-foot span { display: block; margin-top: 2px; font-size: 13px; color: var(--muted-dark); }
+.hch-foot .btns { display: flex; gap: 10px; flex-wrap: wrap; }
+.hch-foot .btn-line { color: #fff; border-color: rgba(255,255,255,.3); background: transparent; }
+@media (max-width: 720px) {
+  .cases.two { grid-template-columns: 1fr; }
+  .hch-row { padding: 14px 16px; gap: 10px 14px; } .hch { font-size: 13.5px; } .hch svg { width: 18px; height: 18px; } .hch-row > b { width: 100%; }
+  .hch-foot { padding: 22px 20px; } .hch-foot .btns, .hch-foot .btn { width: 100%; justify-content: center; }
+}
