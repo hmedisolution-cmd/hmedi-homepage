@@ -41,7 +41,7 @@
  },
  "index": {
   "date": "2026-12-02",
-  "sig": "14359bc6984a5eae312b1c9b76250aa1308572c2"
+  "sig": "102e2cb44ab9f3de858ffa1035149260438b735d"
  },
  "insights": {
   "date": "2026-12-02",
@@ -49,23 +49,23 @@
  },
  "marketing": {
   "date": "2026-12-02",
-  "sig": "70fe3f0d9d2b44a6e41cb3dcee510dfd3015f112"
+  "sig": "6649b0dfa2979836bce783780464c5b8c1581b02"
  },
  "marketing-dermatology": {
   "date": "2026-12-02",
-  "sig": "783c03cf7dc5f1a474ec37b7b8a196b63e080ac1"
+  "sig": "ad1e3595db2ed89b19748a96e6d1bb36ee8e49d7"
  },
  "marketing-ent-surgery-dental": {
   "date": "2026-12-02",
-  "sig": "19165d36d65827397a14925795a452b92359e401"
+  "sig": "202a574180870077aa65c8c4f1b5e377a701c1bd"
  },
  "marketing-internal": {
   "date": "2026-12-02",
-  "sig": "fe7b971b5fed0f7f8939de2dfabb51a04f390c69"
+  "sig": "19df17d849e0553e03eac17dd1607a921b1b121b"
  },
  "marketing-orthopedics": {
   "date": "2026-12-02",
-  "sig": "b3af01834adb95def90c8a2025c8ca6fe4c7b112"
+  "sig": "9535ec557a3d71656265e483dd8f5d997694c52e"
  },
  "portfolio": {
   "date": "2026-12-02",
