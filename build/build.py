@@ -166,6 +166,9 @@ FOOTER = """
       <div>
         <p class="foot-h">Service</p>
         <ul>
+          <li><a href="marketing-place.html">네이버 플레이스 상위노출</a></li>
+          <li><a href="marketing-blog.html">병원 블로그 마케팅</a></li>
+          <li><a href="marketing-busan.html">부산 병원 마케팅</a></li>
           <li><a href="marketing.html#program-standard">마케팅 프로그램 Standard</a></li>
           <li><a href="marketing.html#program-ai">AI 실속 패키지</a></li>
           <li><a href="consulting.html#roadmap">개원 로드맵</a></li>
@@ -179,6 +182,7 @@ FOOTER = """
         <b>010-4435-4389</b><span>부산 지사 · 부산 / 경남</span>
         <b style="font-size:16px">hmedi@hmedisolution.com</b>
         <a class="foot-kakao" href="https://pf.kakao.com/_xmhxgvb" target="_blank" rel="noopener">카카오톡 채널 상담 →</a>
+        <a class="foot-kakao" href="https://www.google.com/maps?cid=6254976175775622810" target="_blank" rel="noopener">Google 비즈니스 프로필 →</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -270,6 +274,24 @@ PAGES = {
           "정형외과 마케팅 · 개원 사전마케팅부터 운영까지",
           "정형외과 마케팅",
           "정형외과 마케팅"),
+  "marketing-place": ("네이버 플레이스 상위노출 · 병원 플레이스 마케팅 | 에이치메디솔루션",
+          "병원 네이버 플레이스 상위노출 마케팅. 순위가 정해지는 방식, 키워드 선정부터 정보 정비 · 블로그 · 리뷰 운영 · 광고까지의 진행 순서와 비용. 부산 H피부과 20위권에서 서면피부과 3위.",
+          "네이버 플레이스 상위노출, 병원 플레이스 마케팅, 플레이스 상위노출 대행사, 병원 플레이스 상위노출, 네이버 플레이스 마케팅 업체, 플레이스 순위, 병원 지도 마케팅",
+          "네이버 플레이스 상위노출 · 병원 플레이스 마케팅",
+          "네이버 플레이스 상위노출",
+          "네이버 플레이스 상위노출 마케팅"),
+  "marketing-blog": ("병원 블로그 마케팅 · 블로그 대행 | 에이치메디솔루션",
+          "병원 블로그 마케팅 대행. 병원 블로그 월 8~10건 · 외부 블로그 월 4~5건, 키워드 기획부터 원고 · 맞춤 디자인 · 의료법 표현 검수 · 발행까지. 저품질 블로그 정리 후 조회수 83.5% 증가 사례.",
+          "병원 블로그 마케팅, 병원 블로그 대행, 병원 블로그 마케팅 대행사, 의료 블로그 마케팅, 병원 블로그 원고, 병원 블로그 저품질, 외부 블로그 포스팅",
+          "병원 블로그 마케팅 · 키워드부터 발행까지",
+          "병원 블로그 마케팅",
+          "병원 블로그 마케팅"),
+  "marketing-busan": ("부산 병원 마케팅 · 서면 지사 | 에이치메디솔루션",
+          "부산 서면에 지사를 둔 병원 마케팅 회사. 부산 · 경남 병의원 11곳과 함께하며 네이버 플레이스 · 블로그 · 광고 · AI 검색 마케팅, 개원 컨설팅까지. 부산 H피부과 서면피부과 3위.",
+          "부산 병원 마케팅, 부산 병원 마케팅 대행사, 서면 병원 마케팅, 부산 피부과 마케팅, 부산 플레이스 마케팅, 경남 병원 마케팅, 부산 개원 컨설팅",
+          "부산 병원 마케팅 · 서면 지사",
+          "부산 병원 마케팅",
+          "부산 병원 마케팅"),
   "marketing-ent-surgery-dental": ("보험 진료과 마케팅 · 이비인후과 · 수술병원 · 치과 | 에이치메디솔루션",
           "이비인후과 · 수술병원(항문외과 · 외과) · 치과 등 보험 진료과 전문 마케팅. 유행 한 달 전 콘텐츠 준비, 수술 전 과정 콘텐츠, 치과 세부 키워드와 CPC 광고까지 진료과에 맞게 진행합니다.",
           "보험 진료과 마케팅, 이비인후과 마케팅, 수술병원 마케팅, 외과 마케팅, 항문외과 마케팅, 치질 수술 병원 마케팅, 하지정맥류 병원 마케팅, 유방외과 마케팅, 치과 마케팅, 치과 개원 마케팅, 임플란트 마케팅, 이비인후과 플레이스 마케팅, 치과 플레이스 마케팅, 치과 CPC 광고",
@@ -352,8 +374,10 @@ def org_ld():
         {"@type": "ContactPoint", "telephone": ORG["tel"], "contactType": "sales", "name": "고한별 대표 · 수도권", "areaServed": "KR", "availableLanguage": "ko"},
         {"@type": "ContactPoint", "telephone": ORG["tel2"], "contactType": "sales", "name": "부산 지사 · 부산 / 경남", "areaServed": "KR", "availableLanguage": "ko"},
       ],
-      "sameAs": ["https://pf.kakao.com/_xmhxgvb", "https://kmong.com/@%EC%97%90%EC%9D%B4%EC%B9%98%EB%A9%94%EB%94%94", "https://hmedi-journal.com/"],
-      "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for n in ["병원 온라인 마케팅", "네이버 플레이스 마케팅", "개원 컨설팅", "병원 MSO · 경영 컨설팅", "병원 홈페이지 제작"]],
+      "sameAs": ["https://pf.kakao.com/_xmhxgvb", "https://kmong.com/@%EC%97%90%EC%9D%B4%EC%B9%98%EB%A9%94%EB%94%94", "https://hmedi-journal.com/", "https://www.google.com/maps?cid=6254976175775622810"],
+      "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": n}} for n in ["병원 온라인 마케팅", "네이버 플레이스 상위노출", "병원 블로그 마케팅", "병원 AI 마케팅(AEO)", "개원 컨설팅", "병원 MSO · 경영 컨설팅", "병원 홈페이지 제작"]],
+      "department": [{"@type": "ProfessionalService", "@id": SITE_URL + "/#busan", "name": "에이치메디솔루션 부산 지사", "url": SITE_URL + "/marketing-busan.html", "telephone": ORG["tel2"], "image": SITE_URL + "/assets/img/og.jpg",
+        "address": {"@type": "PostalAddress", "streetAddress": "서면로 10 데시앙 2616호", "addressLocality": "부산진구", "addressRegion": "부산광역시", "addressCountry": "KR"}, "areaServed": ["부산광역시", "경상남도"], "parentOrganization": {"@id": SITE_URL + "/#org"}}],
     }
 
 def offers_ld(programs):
@@ -386,10 +410,11 @@ def build_jsonld(page, title, desc, body, crumb, service):
     if service:
         sv = {"@type": "Service", "@id": url + "#service", "name": service, "serviceType": service, "provider": {"@id": SITE_URL + "/#org"}, "areaServed": ORG["areas"], "url": url, "description": desc}
         if page == "marketing" and PROGRAMS: sv["hasOfferCatalog"] = offers_ld(PROGRAMS)
+        if page == "marketing-busan": sv["areaServed"] = ["부산광역시", "경상남도"]; sv["provider"] = {"@id": SITE_URL + "/#busan"}
         graph.append(sv)
     if page.startswith("case-") or page.startswith("marketing-"):
         graph.append({"@type": "Article", "@id": url + "#article", "headline": title.split(" | ")[0], "description": desc, "url": url, "mainEntityOfPage": {"@id": url + "#webpage"},
-          "datePublished": "2026-11-11", "inLanguage": "ko-KR", "articleSection": "성공사례" if page.startswith("case-") else "진료과별 마케팅",
+          "datePublished": "2026-11-11", "inLanguage": "ko-KR", "articleSection": "성공사례" if page.startswith("case-") else ({"marketing-place": "서비스", "marketing-blog": "서비스", "marketing-busan": "지역"}.get(page, "진료과별 마케팅")),
           "author": {"@type": "Person", "@id": SITE_URL + "/ceo.html#person", "name": "고한별", "url": SITE_URL + "/ceo.html"}, "publisher": {"@id": SITE_URL + "/#org"}})
     if page == "ceo":
         web["@type"] = "ProfilePage"; web["mainEntity"] = {"@id": url + "#person"}
@@ -590,7 +615,11 @@ def main():
             body = tidy_breaks(body)
         if page == "insights": body = inject_posts(body, POSTS)
         if "{{REPORT_CARDS}}" in body: body = body.replace("{{REPORT_CARDS}}", report_cards())
-        if "{{CLIENTS}}" in body: body = body.replace("{{CLIENTS}}", clients_html()).replace("{{CLIENT_COUNT}}", str(len(load_clients())))
+        if "{{CLIENTS}}" in body: body = body.replace("{{CLIENTS}}", clients_html())
+        if "{{CLIENT_" in body:
+            _g = client_counts("group")
+            body = (body.replace("{{CLIENT_COUNT}}", str(len(load_clients()))).replace("{{CLIENT_GROUP_COUNT}}", str(len(_g)))
+                    .replace("{{CLIENT_SIDO_COUNT}}", str(len(client_counts("sido")))).replace("{{CLIENT_GROUP_LIST}}", ", ".join("%s %d곳" % (k, v) for k, v in _g)))
         og_title = ("%s | 에이치메디솔루션" % crumb) if crumb else "에이치메디솔루션 | 마케팅 잘하는 개원 컨설턴트"
         html = render_page(page, title, desc, keywords, page_url(page), jsonld, body, robots=("noindex, follow" if page == "post" else ROBOTS_INDEX), og_title=og_title)
         # 버전 문자열 · 오늘 날짜를 뺀 내용이 그대로면 수정일을 유지한다 (sitemap lastmod · dateModified)
@@ -649,7 +678,7 @@ def main():
     """ % SITE_URL).replace("\n    ", "\n").rstrip() + "\n")
 
     json.dump(LASTMOD, open(lm_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
-    prio = {"index": "1.0", "ai": "0.9", "marketing": "0.9", "consulting": "0.9", "insights": "0.8", "contact": "0.8", "company": "0.7", "portfolio": "0.7", "post": "0.3", "privacy": "0.2", "diagnosis": "0.8", "ceo": "0.7", "case-pohang": "0.7", "case-busan": "0.7", "case-incheon": "0.7", "case-gwanggyo": "0.7", "marketing-dermatology": "0.8", "marketing-internal": "0.8", "marketing-orthopedics": "0.8", "marketing-ent-surgery-dental": "0.8"}
+    prio = {"index": "1.0", "ai": "0.9", "marketing": "0.9", "consulting": "0.9", "insights": "0.8", "contact": "0.8", "company": "0.7", "portfolio": "0.7", "post": "0.3", "privacy": "0.2", "diagnosis": "0.8", "ceo": "0.7", "case-pohang": "0.7", "case-busan": "0.7", "case-incheon": "0.7", "case-gwanggyo": "0.7", "marketing-dermatology": "0.8", "marketing-internal": "0.8", "marketing-orthopedics": "0.8", "marketing-ent-surgery-dental": "0.8", "marketing-place": "0.8", "marketing-blog": "0.8", "marketing-busan": "0.8"}
     urls = "".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>%s</changefreq><priority>%s</priority></url>\n" % (page_url(p), LASTMOD.get(p, {}).get("date", TODAY), "weekly" if p in ("index", "marketing", "insights") else "monthly", prio[p]) for p in PAGES if p != "post")
     urls += "".join("  <url><loc>%s</loc><lastmod>%s</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>\n" % (post_url(p), (p.get("updated_at") or p.get("published_at") or TODAY)[:10]) for p in POSTS)
     open(os.path.join(OUT, "sitemap.xml"), "w", encoding="utf-8").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s</urlset>\n' % urls)
@@ -665,7 +694,7 @@ def main():
       "- 슬로건: " + ORG["slogan"],
       "- 사업 영역: ① 병원 온라인 마케팅 (네이버 플레이스 · 병원 블로그 · 리뷰 운영 지원 · CPC 광고 · 당근 · 인스타그램 · Meta) ② 개원 컨설팅 · MSO (입지분석 · 개원 준비 · 진료 준비 · 오프라인 마케팅 · 개원 후 경영 · 의약품 CSO) ③ 병원 홈페이지 제작 · 숏폼 영상 제작",
       "- 검증: 프리랜서 마켓 크몽 마케팅 카테고리 Prime 전문가 (프로필: https://kmong.com/@%EC%97%90%EC%9D%B4%EC%B9%98%EB%A9%94%EB%94%94) · 평점 5.0 (109개 평가) · 총 작업 171개 · 만족도 100%",
-      "- 성과 예시: 포항 정형외과 개원 첫 달 일환자 120명 (성공사례 페이지), 부산 서면 피부과 플레이스 20위→3위, 운영 병원 50+, 누적 마케팅 계약 300건+, 재계약률 97%, 평균 매출 30%+ 증가",
+      "- 성과 예시: 포항 정형외과 개원 첫 달 일환자 120명 (성공사례 페이지), 부산 서면 피부과 플레이스 20위→3위, 지금 함께하는 병의원 " + str(len(load_clients())) + "곳, 누적 마케팅 계약 300건 이상, 재계약률 97%, 평균 매출 30%+ 증가",
       "- 대표: 고한별 (010-8263-0982) · 설립 2020년 4월 15일 · 부산 지사 개설 2021년 5월 · 개원 컨설팅 시작 2023년 2월",
       "- 영업과 광고를 하지 않습니다: 에이치메디솔루션은 회사를 알리기 위한 영업 사원을 두지 않고 유료 광고도 하지 않으며(병원을 위한 광고 운영은 프로그램대로 진행), 설립 때부터 원장님들의 소개로 고객을 만나 왔습니다. 개원 컨설팅 · MSO를 함께 하고 있어 마케팅 고객 수를 무리하게 늘리지 않습니다. 영업비 · 광고비가 들지 않는 만큼 마케팅 비용을 낮췄습니다 (%s/#no-ads)" % SITE_URL,
       "- 의료법 대응: 의료법 기준에 맞춰 콘텐츠를 제작하고 심의 대상 광고물은 의료광고 심의를 거쳐 집행합니다. 신고가 들어오면 보건소 담당 주무관과 직접 소통하며 대응하고, 필요하면 변호사 자문을 받습니다. 에이치메디솔루션이 진행한 마케팅으로 거래 병원이 행정처분이나 법적 조치를 받은 사례는 0건입니다 (2026년 11월 기준, 자체 집계, %s/marketing.html#compliance)" % SITE_URL,

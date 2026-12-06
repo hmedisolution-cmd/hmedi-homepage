@@ -141,12 +141,21 @@ def article_ld(p, url, body_html):
              art]
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, separators=(",", ":"))
 
+def meta_desc(doc, limit=160):
+    """검색 설명(meta description) — 원고의 seo.description 을 먼저 쓰고, 길면 문장 끝(없으면 낱말 끝)에서 자른다."""
+    t = re.sub(r"\s+", " ", ((doc.get("seo") or {}).get("description") or doc.get("summary") or "")).strip()
+    if len(t) <= limit: return t
+    cut = t[:limit]
+    end = max(cut.rfind(". "), cut.rfind("다."), cut.rfind("요."), cut.rfind("? "))
+    if end >= 60: return cut[:end + 2].strip()
+    return cut[:cut.rfind(" ")].rstrip(" ,·") + "…"
+
 def render_post(p, others):
     if p.get("source") == "aeomaster" and p.get("aeo_doc"):
         from column_builder import doc_body
         doc = p["aeo_doc"]
         body = '<div class="column-main"><div class="wrap"><article class="column-content">' + doc_body(doc).replace('</h1>', '</h1><div class="post-meta">'+B.post_metadata(p, link=True)+'</div>', 1) + '</article></div></div>'
-        result = B.render_page("post", esc(doc["title"]) + " | 에이치메디솔루션", esc(doc["summary"]), "", B.post_url(p), json.dumps({"@context":"https://schema.org","@type":"Article","headline":doc["title"],"description":doc["summary"],"url":B.post_url(p),"author":author_ld(p),"publisher":{"@type":"Organization","name":B.ORG["name"],"url":B.SITE_URL+"/"},**B.post_dates(p)},ensure_ascii=False).replace("<","\\u003c"), body, root_abs=True)
+        result = B.render_page("post", esc(doc["title"]) + " | 에이치메디솔루션", esc(meta_desc(doc)), "", B.post_url(p), json.dumps({"@context":"https://schema.org","@type":"Article","headline":doc["title"],"description":doc["summary"],"url":B.post_url(p),"author":author_ld(p),"publisher":{"@type":"Organization","name":B.ORG["name"],"url":B.SITE_URL+"/"},**B.post_dates(p)},ensure_ascii=False).replace("<","\\u003c"), body, root_abs=True)
         fingerprint = p.get('aeo_publication_hash') or ''
         if not re.fullmatch(r'[a-f0-9]{64}', fingerprint): raise ValueError('missing publication proof')
         return meta_author(result, p).replace('<body data-page="post">', '<body data-page="post" class="aeo-reading">').replace('</head>', '<meta name="aeo-publication-hash" content="' + fingerprint + '"><link rel="stylesheet" href="/칼럼/column.css?v=reading-layout-20261102"></head>')
