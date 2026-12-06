@@ -1,82 +1,94 @@
 {
  "ai": {
-  "date": "2026-12-02",
-  "sig": "b554ce36695cecd0617efc178d422a9dcd9cf965"
+  "date": "2026-12-06",
+  "sig": "8d7494d1984a8ddb08c707ac87f6333ce251b2f0"
  },
  "case-busan": {
-  "date": "2026-12-02",
-  "sig": "b515b100afffaeada8d0e2b309d378b5536bc626"
+  "date": "2026-12-06",
+  "sig": "e2b41fbbf3d5a59b3945187767069dc813c319a4"
  },
  "case-gwanggyo": {
-  "date": "2026-12-02",
-  "sig": "99a7da08c7160877de350de510c1c2ec1ca44c7a"
+  "date": "2026-12-06",
+  "sig": "eaf908603f025f67c06ea0d8c33f94d95ca8ce68"
  },
  "case-incheon": {
-  "date": "2026-12-02",
-  "sig": "5fab99fc4f83f963206e95ec87ac6a08f23be3d2"
+  "date": "2026-12-06",
+  "sig": "cde845ad82de8038a10ff3821672f28208869c56"
  },
  "case-pohang": {
-  "date": "2026-12-02",
-  "sig": "5d4f7b8545200e829d77a09af360261749bc9f7f"
+  "date": "2026-12-06",
+  "sig": "c5dadf6cbba192ebe49df8a26abd970abc2290a3"
  },
  "ceo": {
-  "date": "2026-12-02",
-  "sig": "8f15d50957475e82d148928645b1efae32a106eb"
+  "date": "2026-12-06",
+  "sig": "958d077ef66c2525214b0de424d009e66d0114dd"
  },
  "company": {
-  "date": "2026-12-02",
-  "sig": "ba80c7332b2c649069fc24107fd1a24abe4256f5"
+  "date": "2026-12-06",
+  "sig": "29329ef8ea666f80990fad28a51fa72f735b97ec"
  },
  "consulting": {
-  "date": "2026-12-02",
-  "sig": "9cdbd322446bcd2c71f6128442f0eb0a5a02a68c"
+  "date": "2026-12-06",
+  "sig": "1fa859da5ecf13886c4f8e503fa42b8e0f23b049"
  },
  "contact": {
-  "date": "2026-12-02",
-  "sig": "289d0c2fa63d997e5f665419d2027d0477707d2f"
+  "date": "2026-12-06",
+  "sig": "a0a74ae8e5abd1728991fcc46589cc6361305c93"
  },
  "diagnosis": {
-  "date": "2026-12-02",
-  "sig": "d13c42716f9d495b16beb77543b52550510dfca7"
+  "date": "2026-12-06",
+  "sig": "bca5934d9c428cf7913fcbc962acd380636bb750"
  },
  "index": {
-  "date": "2026-12-02",
-  "sig": "102e2cb44ab9f3de858ffa1035149260438b735d"
+  "date": "2026-12-06",
+  "sig": "c65dfe232a2d147a4229e650246e6744cdc7166c"
  },
  "insights": {
-  "date": "2026-12-05",
-  "sig": "0769cac3a0291e66eb8bbaa266b3dab912c19f27"
+  "date": "2026-12-06",
+  "sig": "6190caa45955f79ef64893cd53b4f7f75e2653a4"
  },
  "marketing": {
-  "date": "2026-12-02",
-  "sig": "6649b0dfa2979836bce783780464c5b8c1581b02"
+  "date": "2026-12-06",
+  "sig": "81f22c9d7a5487ee6bc5c8f3d0a81278fc5ab129"
+ },
+ "marketing-blog": {
+  "date": "2026-12-06",
+  "sig": "6f539c571cab7d5800b525dc51bf74d7929d0503"
+ },
+ "marketing-busan": {
+  "date": "2026-12-06",
+  "sig": "5e13ef8c8ccd9755377e6aeeec6fe5a2c40dbc58"
  },
  "marketing-dermatology": {
-  "date": "2026-12-02",
-  "sig": "ad1e3595db2ed89b19748a96e6d1bb36ee8e49d7"
+  "date": "2026-12-06",
+  "sig": "592ee8636fd81adf3e4eb959e281f58e077b6604"
  },
  "marketing-ent-surgery-dental": {
-  "date": "2026-12-02",
-  "sig": "202a574180870077aa65c8c4f1b5e377a701c1bd"
+  "date": "2026-12-06",
+  "sig": "414ad0f3eecba76c700c538e28b2cd7b5e1b1ebe"
  },
  "marketing-internal": {
-  "date": "2026-12-02",
-  "sig": "19df17d849e0553e03eac17dd1607a921b1b121b"
+  "date": "2026-12-06",
+  "sig": "b00e9e178f9795fc4a56d9af9a5c2a6085e5f0e3"
  },
  "marketing-orthopedics": {
-  "date": "2026-12-02",
-  "sig": "9535ec557a3d71656265e483dd8f5d997694c52e"
+  "date": "2026-12-06",
+  "sig": "acd409616bbdccadaf04d2846f89b551031cbdac"
+ },
+ "marketing-place": {
+  "date": "2026-12-06",
+  "sig": "84d7a34b47b79fd7bc9ea822b249be07ec3f9f08"
  },
  "portfolio": {
-  "date": "2026-12-02",
-  "sig": "0fa7d0419d6d79588d4c8dcf3bf656988ce76584"
+  "date": "2026-12-06",
+  "sig": "ec788937875d77831e613fe71325d2783c5a778e"
  },
  "post": {
-  "date": "2026-12-02",
-  "sig": "341fb6b1307b6e9a89a2ebd30da77c44071bc8c6"
+  "date": "2026-12-06",
+  "sig": "6f88f64a36de1061f88e8baaa6c95463a647c363"
  },
  "privacy": {
-  "date": "2026-12-02",
-  "sig": "dfd8a8cba0e7d03fd6c8f4bfd466bb0dcdcb8992"
+  "date": "2026-12-06",
+  "sig": "e771e6cfcf2160c3fa8f4b2bf3a1a56c5f8b1a85"
  }
 }
