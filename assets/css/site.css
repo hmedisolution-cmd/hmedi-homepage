@@ -182,6 +182,9 @@ body.menu-open .menu-links a:nth-child(2) { transition-delay: .22s; }
 body.menu-open .menu-links a:nth-child(3) { transition-delay: .29s; }
 body.menu-open .menu-links a:nth-child(4) { transition-delay: .36s; }
 body.menu-open .menu-links a:nth-child(5) { transition-delay: .43s; }
+body.menu-open .menu-links > a:nth-child(6) { transition-delay: .50s; }
+body.menu-open .menu-links > a:nth-child(7) { transition-delay: .57s; }
+body.menu-open .menu-links > a:nth-child(8) { transition-delay: .64s; }
 .menu-aside { padding-top: 14px; color: var(--muted-dark); font-size: 15px; line-height: 1.8; }
 .menu-aside strong { color: #fff; display: block; font-size: 22px; letter-spacing: -.02em; margin-bottom: 14px; }
 .menu-aside .big { font-family: var(--font-display); font-size: 30px; font-weight: 700; color: #fff; letter-spacing: -.01em; display: block; margin: 20px 0 4px; }
